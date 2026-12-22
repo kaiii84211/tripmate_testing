@@ -1,0 +1,6 @@
+{
+  "name": "TripMate",
+  "description": "好友出遊紀錄與分帳、密室破關紀錄、功能提案互動原型",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

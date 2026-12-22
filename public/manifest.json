@@ -1,0 +1,18 @@
+{
+  "name": "TripMate 好友出遊紀錄",
+  "short_name": "TripMate",
+  "description": "六位好友的出遊行程、共同相簿、分帳結算、密室逃脫紀錄與功能提案原型。",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F7F8FA",
+  "theme_color": "#0F766E",
+  "orientation": "any",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
